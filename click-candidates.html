@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>遗韵万象 · 点击音候选</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        background: #11100e;
+        color: #f1e9da;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at 15% 0%, #40382c 0, transparent 34rem),
+          linear-gradient(160deg, #171510, #0c0b09 70%);
+      }
+      main {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0 72px;
+      }
+      h1 {
+        margin: 0;
+        font-family: "Songti SC", SimSun, serif;
+        font-size: clamp(30px, 6vw, 52px);
+        font-weight: 500;
+        letter-spacing: 0.12em;
+      }
+      .intro {
+        margin: 12px 0 34px;
+        color: #a99e8c;
+        line-height: 1.8;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .group {
+        margin: 38px 0 14px;
+        color: #d3b47e;
+        font: 500 17px/1.4 "Songti SC", SimSun, serif;
+        letter-spacing: 0.18em;
+      }
+      article {
+        min-height: 190px;
+        padding: 22px;
+        border: 1px solid #4d4538;
+        border-radius: 16px;
+        background: linear-gradient(145deg, #211e18d9, #16130fd9);
+        box-shadow: 0 18px 50px #0005;
+      }
+      .number {
+        color: #c8a56a;
+        font: 600 12px/1 Georgia, serif;
+        letter-spacing: 0.22em;
+      }
+      h2 {
+        margin: 12px 0 4px;
+        font-family: "Songti SC", SimSun, serif;
+        font-size: 23px;
+        font-weight: 500;
+      }
+      p {
+        min-height: 50px;
+        margin: 8px 0 18px;
+        color: #aaa08f;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      audio {
+        width: 100%;
+        height: 36px;
+      }
+      button {
+        width: 100%;
+        margin-top: 10px;
+        padding: 11px 14px;
+        border: 1px solid #6d5c40;
+        border-radius: 999px;
+        color: #e6d8c1;
+        background: #292319;
+        cursor: pointer;
+        transition: background 160ms ease, border-color 160ms ease;
+      }
+      button:hover { background: #342c20; border-color: #a48554; }
+      button.is-playing { border-color: #d4ad70; color: #fff4df; }
+      .note {
+        margin-top: 26px;
+        color: #766d60;
+        font-size: 13px;
+      }
+      @media (max-width: 680px) {
+        main { padding-top: 34px; }
+        .grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="number">ECHOES OF HERITAGE · CLICK AUDITION</p>
+      <h1>点击音候选</h1>
+      <p class="intro">
+        四个方向都保留短促、克制的交互感。点击“试听”或直接播放，记住最喜欢的编号即可。
+      </p>
+      <h2 class="group">参考方向</h2>
+      <section class="grid">
+        <article>
+          <span class="number">候选 01</span>
+          <h2>紧致木击</h2>
+          <p>最短、最干脆。接近岩城印象的木质感，但音高略微提高，尾音更短。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/01-tight-wood.wav"></audio>
+          <button data-audio="01">试听 01</button>
+        </article>
+        <article>
+          <span class="number">候选 02</span>
+          <h2>柔和木纸</h2>
+          <p>木质主体带一点纸面触感，高频被压低，听感温和且仍有明确反馈。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/02-soft-wood-paper.wav"></audio>
+          <button data-audio="02">试听 02</button>
+        </article>
+        <article>
+          <span class="number">候选 03</span>
+          <h2>纸面轻点</h2>
+          <p>更接近翻页轻触，木质颗粒少一些，适合不希望点击声抢画面的交互。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/03-paper-touch.wav"></audio>
+          <button data-audio="03">试听 03</button>
+        </article>
+        <article>
+          <span class="number">候选 04</span>
+          <h2>低沉轻叩</h2>
+          <p>最柔和、最低沉的一版，有轻微圆润的“叩”感，不尖锐也不带铃声。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/04-low-knock.wav"></audio>
+          <button data-audio="04">试听 04</button>
+        </article>
+      </section>
+      <h2 class="group">主题方向</h2>
+      <section class="grid">
+        <article>
+          <span class="number">候选 05</span>
+          <h2>花影轻触</h2>
+          <p>短促的柔和木质点触，带一点花影般的轻盈感，没有铃声或高频余音。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/05-flower-touch.wav"></audio>
+          <button data-audio="05">试听 05</button>
+        </article>
+        <article>
+          <span class="number">候选 06</span>
+          <h2>竹节轻叩</h2>
+          <p>略带空腔感的轻巧竹木敲击，比木击更轻，轮廓清楚但不尖锐。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/06-bamboo-tap.wav"></audio>
+          <button data-audio="06">试听 06</button>
+        </article>
+        <article>
+          <span class="number">候选 07</span>
+          <h2>卵石轻碰</h2>
+          <p>圆润、低沉的石质短击，有厚度但收得很快，适合安静的界面反馈。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/07-stone-knock.wav"></audio>
+          <button data-audio="07">试听 07</button>
+        </article>
+        <article>
+          <span class="number">候选 08</span>
+          <h2>墨滴落纸</h2>
+          <p>带轻微下坠感的低音点触和一点纸面细响，气质更文雅、更内敛。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/08-ink-drop.wav"></audio>
+          <button data-audio="08">试听 08</button>
+        </article>
+        <article>
+          <span class="number">候选 09</span>
+          <h2>印章轻落</h2>
+          <p>低沉的落印感和很轻的纸面摩擦，反馈明确，但不会压过背景音乐。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/09-seal-press.wav"></audio>
+          <button data-audio="09">试听 09</button>
+        </article>
+      </section>
+      <h2 class="group">清晰方向</h2>
+      <section class="grid">
+        <article>
+          <span class="number">候选 10</span>
+          <h2>清脆木击</h2>
+          <p>比前几版更打开、更清楚，带很短的木质空气感，尾部依然收得干净。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/10-clear-wood.wav"></audio>
+          <button data-audio="10">试听 10</button>
+        </article>
+        <article>
+          <span class="number">候选 11</span>
+          <h2>纸页空气</h2>
+          <p>轻微纸页气和柔和木质落点，清晰但不呈现尖锐的电子高频。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/11-paper-air.wav"></audio>
+          <button data-audio="11">试听 11</button>
+        </article>
+        <article>
+          <span class="number">候选 12</span>
+          <h2>竹木弹响</h2>
+          <p>略高、略亮的竹木空腔感，反馈明确，适合更轻快的主题入口。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/12-bamboo-pop.wav"></audio>
+          <button data-audio="12">试听 12</button>
+        </article>
+        <article>
+          <span class="number">候选 13</span>
+          <h2>轻键触感</h2>
+          <p>最短的清晰方向，接近轻键盘按键，几乎没有拖尾和低频闷感。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/13-light-key.wav"></audio>
+          <button data-audio="13">试听 13</button>
+        </article>
+        <article>
+          <span class="number">候选 14</span>
+          <h2>瓷面轻触</h2>
+          <p>清楚的中高频点触，带一点瓷质清亮感，但刻意控制余音。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/14-porcelain-touch.wav"></audio>
+          <button data-audio="14">试听 14</button>
+        </article>
+        <article>
+          <span class="number">候选 15</span>
+          <h2>干爽轻弹</h2>
+          <p>介于木质和按键之间，起音最干净，适合不希望声音闷住的界面。</p>
+          <audio controls preload="metadata" src="/audio/click-candidates/15-dry-snap.wav"></audio>
+          <button data-audio="15">试听 15</button>
+        </article>
+      </section>
+      <p class="note">建议佩戴耳机试听；手机扬声器对低频差异的呈现会弱一些。</p>
+    </main>
+    <script>
+      const players = [...document.querySelectorAll("audio")];
+      document.querySelectorAll("button[data-audio]").forEach((button) => {
+        button.addEventListener("click", () => {
+          players.forEach((audio, index) => {
+            audio.pause();
+            audio.currentTime = 0;
+            document.querySelectorAll("button[data-audio]")[index].classList.remove("is-playing");
+          });
+          const index = Number(button.dataset.audio) - 1;
+          button.classList.add("is-playing");
+          players[index].play();
+          players[index].addEventListener("ended", () => button.classList.remove("is-playing"), { once: true });
+        });
+      });
+    </script>
+  </body>
+</html>
